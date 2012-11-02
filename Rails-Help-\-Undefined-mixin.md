@@ -1,6 +1,6 @@
-### Help, I'm getting an `undefined mixin...` error
+### Help, I'm getting an `undefined mixin` error
 
-If you just installed bourbon and you're getting an `undefined mixin...` error, you may have a cacheing issue.
+If you just installed bourbon and you're getting an `undefined mixin` error, you may have a cacheing issue.
 
 Try this:
 
