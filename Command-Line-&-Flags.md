@@ -20,9 +20,11 @@ This will generate a folder called `bourbon` containing all the mixins and other
 
 ## Force Install
 Force install/overwrite in current directory
+
     bourbon install --force
 
 Force install/overwrite in specific directory
+
     bourbon install --force --path ./stylesheets/sass/
 
 ## Update
