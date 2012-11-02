@@ -8,7 +8,7 @@ Flags:
 * `--force`
 * `--version` `-v`
 
-###Install bourbon:
+## Install
 
     # Install bourbon into current directory
     bourbon install
@@ -18,14 +18,14 @@ Flags:
 
 This will generate a folder called `bourbon` containing all the mixins and other necessary bourbon files. It is recommended not to add or modify the bourbon files so that you can update bourbon easily.
 
-### Force Install Bourbon
+### Force Install
 Force install/overwrite in current directory
     bourbon install --force
 
 Force install/overwrite in specific directory
     bourbon install --force --path ./stylesheets/sass/
 
-### Updating Bourbon
+### Update
 This will delete the bourbon directory and regenerate it.
 
     # Update current directory
