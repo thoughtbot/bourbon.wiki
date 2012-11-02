@@ -1,1 +1,1 @@
-Welcome to the bourbon wiki!
+Visit the [Pages](https://github.com/thoughtbot/bourbon/wiki/_pages)
