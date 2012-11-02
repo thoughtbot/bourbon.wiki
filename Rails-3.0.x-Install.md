@@ -1,3 +1,11 @@
+In your Gemfile:
+
+    gem 'bourbon'
+
+Then run:
+
+    $ bundle install
+
 For Rails 3.0.x you must run the installation rake task. You should run this task every time a new version of Bourbon is released.
 This will copy the Sass files into your project's `public/stylesheets/sass` directory.
 
