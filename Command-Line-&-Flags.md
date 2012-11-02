@@ -19,12 +19,11 @@ Flags:
 This will generate a folder called `bourbon` containing all the mixins and other necessary bourbon files. It is recommended not to add or modify the bourbon files so that you can update bourbon easily.
 
 ## Force Install
-Force install/overwrite in current directory
-
+    
+    #Force install/overwrite in current directory
     bourbon install --force
 
-Force install/overwrite in specific directory
-
+    # Force install/overwrite in specific directory
     bourbon install --force --path ./stylesheets/sass/
 
 ## Update
