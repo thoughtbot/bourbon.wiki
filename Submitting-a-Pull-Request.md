@@ -1,11 +1,8 @@
-We love it when the community contributes to our open-source work.
+A general rule when considering filing a pull request for a new mixin:  
+Do the following browsers *only* support the CSS3 property using vendor specific prefixes?  
+If the answer is *yes*, there is a high chance the mixin will be accepted via a pull request.
 
-A general rule when considering filing a pull request for a new mixin: Do the following browsers *only* support the CSS3 property using vendor specific prefixes?  
-If the answer is yes, there is a high chance the mixin will be accepted via a pull request.
-
-*Bourbon does not intend to support IE filters.*
-
-See our [browser support page]() for specific details.
+See our [browser support page](https://github.com/thoughtbot/bourbon/wiki/Browser-Support) for specific details.
 
 Resources for checking browser support:
 
