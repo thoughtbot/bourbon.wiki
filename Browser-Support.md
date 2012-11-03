@@ -7,4 +7,4 @@ Bourbon aims to provide support for CSS3 properties that are not yet fully suppo
 * Opera 10+
 * IE 9+
 
-*Bourbon does not intend to support IE filters.*
+**Bourbon does not intend to support IE filters.**
