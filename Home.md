@@ -1,4 +1,4 @@
-Visit the [Pages](https://github.com/thoughtbot/bourbon/wiki/_pages)
+### Visit the [Pages](https://github.com/thoughtbot/bourbon/wiki/_pages)
 
 ## Changelog
 
