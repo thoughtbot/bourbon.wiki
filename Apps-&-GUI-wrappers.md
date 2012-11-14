@@ -1,1 +1,2 @@
 * [Hammer for Mac](http://hammerformac.com/) has built in Bourbon support. [View the docs](http://help.hammerformac.com/features/compiling.html)
+* [Codekit](http://incident57.com/codekit/) support: coming soon
