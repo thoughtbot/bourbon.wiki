@@ -1,8 +1,8 @@
 * [Hammer for Mac](http://hammerformac.com/) — **Full Support** — [View the docs](http://help.hammerformac.com/features/compiling.html)
 
-* [Codekit](http://incident57.com/codekit/) **support coming soon**
+* [Codekit](http://incident57.com/codekit/) — **Full Support Coming Soon**
 
-* [LiveReload](http://livereload.com/) - Unofficial Support
+* [LiveReload](http://livereload.com/) - **Unofficial Support**
 
 LiveReload Resources:
 
