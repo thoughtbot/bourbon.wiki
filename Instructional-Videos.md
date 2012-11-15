@@ -1,4 +1,2 @@
 * [Installing Bourbon for Rails](http://vimeo.com/53607129)
-* [Installing Bourbon for a non-rails project](http://vimeo.com/53607127)\
-
-<iframe src="http://player.vimeo.com/video/53607129?badge=0" width="500" height="337" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+* [Installing Bourbon for a non-rails project](http://vimeo.com/53607127)
