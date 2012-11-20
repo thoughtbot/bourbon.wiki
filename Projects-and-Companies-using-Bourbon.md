@@ -13,6 +13,11 @@ Feel free to add your company or project.
 * _Company:_ Your Grind Ltd.
 * _Description:_ We roast our coffee in small batches, and ship when it’s at its best.
 
+##Leaf
+* _Link:_ [http://www.leaf.me](http://www.leaf.me/)
+* _Company:_ Leaf
+* _Description:_ Leaf enables you to efficiently collect payments and interact with customers. We solicit feedback from your customers and provide real-time analytics that make growing your business easy.
+
 ##threespot.
 * _Link:_ [http://www.threespot.com](http://www.threespot.com/)
 * _Company:_ threespot.
