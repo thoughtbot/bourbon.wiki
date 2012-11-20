@@ -9,8 +9,8 @@ The following is a list of companies and projects using Bourbon in a production 
 * _Link:_ [http://thoughtbot.com](http://thoughtbot.com)
 * _Company:_ thoughtbot
 
-##Apprentice.io
+##apprentice.io
 * _Link:_ [http://apprentice.io](http://apprentice.io)
 * _Company:_ thoughtbot
-* _Description:_ Apprentice.io provides designers and developers with a top-notch apprenticeship
+* _Description:_ apprentice.io provides designers and developers with a top-notch apprenticeship
 and connects them with leading employers.
