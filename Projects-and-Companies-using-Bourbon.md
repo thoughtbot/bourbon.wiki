@@ -1,5 +1,10 @@
 The following is a list of companies and projects using Bourbon in a production environment.
 
+##Financial Diligence Networks
+* _Link:_ [http://www.gofdn.com/](http://www.gofdn.com/)
+* _Company:_ Financial Diligence Networks LLC
+* _Description:_ Financial Diligence Networks provides allocators and hedge funds with a beautifully designed web application for sharing, organizing, and analyzing current and comprehensive information necessary for intelligent business decision-making.
+
 ##Trajectory
 * _Link:_ [http://apptrajectory.com](http://apptrajectory.com)
 * _Company:_ thoughtbot
