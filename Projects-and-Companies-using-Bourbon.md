@@ -1,6 +1,12 @@
 The following is a list of companies and projects using Bourbon in a production environment.
 
-##thoughtbot
-* [Trajectory](http://apptrajectory.com)
-* [thoughtbot.com](http://thoughtbot.com)
-* [apprentice.io](http://apprentice.io)
+##Trajectory
+* _Link:_ [http://apptrajectory.com](http://apptrajectory.com)
+
+##thoughtbot.com
+* _Link:_ [thoughtbot.com](http://thoughtbot.com)
+* _Company:_ thoughtbot
+
+##Apprentice.io
+* _Link:_ [http://apprentice.io](http://apprentice.io)
+* _Company:_ thoughtbot
