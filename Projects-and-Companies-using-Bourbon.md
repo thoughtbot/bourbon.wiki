@@ -30,4 +30,4 @@ and connects them with leading employers.
 * _Company:_ thoughtbot
 * _Other Technologies Used:_
     * Ruby On Rails
-    * CoffeeScript
+    * Bourbon Neat
