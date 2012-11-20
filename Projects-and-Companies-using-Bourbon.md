@@ -12,6 +12,8 @@ Feel free to add your company or project.
 * _Link:_ [https://www.yourgrind.com](https://www.yourgrind.com/)
 * _Company:_ Your Grind Ltd.
 * _Description:_ We roast our coffee in small batches, and ship when it’s at its best.
+* _Other technologies used:_
+    * Bourbon Neat
 
 ##Leaf
 * _Link:_ [http://www.leaf.me](http://www.leaf.me/)
