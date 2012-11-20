@@ -1,4 +1,5 @@
-The following is a list of companies and projects using Bourbon in a production environment. Feel free to add your company, but please follow the format.
+The following is a list of companies and projects using Bourbon in a production environment.  
+Feel free to add your company, but please follow the format.
 
 ##Financial Diligence Networks
 * _Link:_ [http://www.gofdn.com/](http://www.gofdn.com/)
