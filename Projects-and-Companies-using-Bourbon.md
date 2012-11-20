@@ -1,6 +1,11 @@
 The following is a list of companies and projects using Bourbon in a production environment.  
 Feel free to add your company or project.
 
+##Remarkable Labs
+* _Link:_ [http://www.remarkablelabs.com](http://www.remarkablelabs.com)
+* _Company:_ Remarkable Labs
+* _Description:_ Remarkable Labs is a Ruby on Rails development shop based out of Toronto, Ontario. Our focus is to build well crafted web applications. We specialize in test-driven development, growing teams through training, and finding solutions for our clients.
+
 ##Financial Diligence Networks
 * _Link:_ [http://www.gofdn.com/](http://www.gofdn.com/)
 * _Company:_ Financial Diligence Networks LLC
