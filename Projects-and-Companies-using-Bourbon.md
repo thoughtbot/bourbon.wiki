@@ -19,6 +19,8 @@ Feel free to add your company or project.
 * _Link:_ [http://www.leaf.me](http://www.leaf.me/)
 * _Company:_ Leaf
 * _Description:_ Leaf enables you to efficiently collect payments and interact with customers. We solicit feedback from your customers and provide real-time analytics that make growing your business easy.
+* _Other technologies used:_
+    * Bourbon Neat
 
 ##threespot.
 * _Link:_ [http://www.threespot.com](http://www.threespot.com/)
