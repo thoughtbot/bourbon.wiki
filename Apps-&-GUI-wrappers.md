@@ -8,6 +8,10 @@ Below is a list of GUI tools that support Bourbon.
 * _URL:_ [http://hammerformac.com](http://hammerformac.com/)
 * **Full Support** — [View the docs](http://help.hammerformac.com/features/compiling.html)
 
+##EDGE for Mac
+* _URL:_ [http://edgeformac.com](http://edgeformac.com/)
+* **Full Support**
+
 ##LiveReload
 * _URL:_ [http://livereload.com](http://livereload.com/)
 * **Unofficial Support**
