@@ -1,6 +1,11 @@
 The following is a list of companies and projects using Bourbon in a production environment.  
 Feel free to add your company or project.
 
+##Edge for Mac
+* _Link:_ [http://edgeformac.com](http://edgeformac.com/)
+* _Company:_ Mech.IO
+* _Description:_ EDGE is a Mac app for designing and styling in the browser. It connects your browser to your text editor so that you can see changes to stylesheets live.
+
 ##threespot.
 * _Link:_ [http://www.threespot.com](http://www.threespot.com/)
 * _Company:_ threespot.
