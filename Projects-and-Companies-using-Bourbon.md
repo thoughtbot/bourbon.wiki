@@ -13,6 +13,7 @@ Feel free to add your company, but please follow the format.
 * _Link:_ [http://apptrajectory.com](http://apptrajectory.com)
 * _Company:_ thoughtbot
 * _Description:_ Trajectory is an agile planning tool for teams of designers and developers.
+* _Other Technologies Used:_
     * Ruby On Rails
     * Backbone.js
 
@@ -21,10 +22,12 @@ Feel free to add your company, but please follow the format.
 * _Company:_ thoughtbot
 * _Description:_ apprentice.io provides designers and developers with a top-notch apprenticeship
 and connects them with leading employers.
+* _Other Technologies Used:_
     * Ruby On Rails
 
 ##thoughtbot.com
 * _Link:_ [http://thoughtbot.com](http://thoughtbot.com)
 * _Company:_ thoughtbot
+* _Other Technologies Used:_
     * Ruby On Rails
     * CoffeeScript
