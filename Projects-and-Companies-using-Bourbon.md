@@ -62,3 +62,12 @@ and connects them with leading employers.
 * _Other technologies used:_
     * Ruby On Rails
     * Bourbon Neat
+
+##checkthis
+* _Link:_ [http://checkthis.com](http://checkthis.com)
+* _Company:_ checkthis
+* _Description:_ Digital posters for social media. Publish here, share anywhere.
+* _Other technologies used:_
+    * Ruby On Rails
+    * CoffeeScript
+    * Spine.js
