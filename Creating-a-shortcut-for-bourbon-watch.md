@@ -4,4 +4,4 @@ Add the following to your ~/.aliases dotfile:
 
 Now just run the following from the command line:
 
-    $ bw
+    bw
