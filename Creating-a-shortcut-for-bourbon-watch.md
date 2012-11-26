@@ -1,4 +1,4 @@
-To create an alias (shortcut) for the bourbon `sass --watch ...` command, follow the steps provided below.
+To create an alias (shortcut) for the bourbon `sass --watch ...` command, follow the steps below.
 
 1. Create an ~/.aliases dotfile:
 
