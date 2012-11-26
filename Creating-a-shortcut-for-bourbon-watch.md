@@ -8,7 +8,7 @@ To create an alias (shortcut) for the bourbon `sass --watch...` command, follow 
 
         source ~/.aliases
 
-1. Add the following to your new ~/.aliases dotfile:
+1. Add the following line to your new ~/.aliases dotfile:
 
         alias bw='sass --watch stylesheets/sass:stylesheets -r ./stylesheets/sass/bourbon/lib/bourbon.rb'
 
