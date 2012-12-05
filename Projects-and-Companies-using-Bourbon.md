@@ -9,7 +9,7 @@ Feel free to add your company or project.
     * Bourbon Neat
 
 ##Reachably
-* _Link:_ <https://www.reachably.com>
+* _Link:_ [http://reachably.com](https://www.reachably.com)
 * _Company:_ Reachably
 * _Description:_ Reachably is site that lets you reach the right people.
 * _Other technologies used:_
@@ -17,31 +17,31 @@ Feel free to add your company or project.
     * Backbone.js
 
 ##Your Grind
-* _Link:_ [https://www.yourgrind.com](https://www.yourgrind.com/)
+* _Link:_ [https://yourgrind.com](https://www.yourgrind.com/)
 * _Company:_ Your Grind Ltd.
 * _Description:_ We roast our coffee in small batches, and ship when it’s at its best.
 * _Other technologies used:_
     * Bourbon Neat
 
 ##Leaf
-* _Link:_ [http://www.leaf.me](http://www.leaf.me/)
+* _Link:_ [http://leaf.me](http://www.leaf.me/)
 * _Company:_ Leaf
 * _Description:_ Leaf enables you to efficiently collect payments and interact with customers. We solicit feedback from your customers and provide real-time analytics that make growing your business easy.
 * _Other technologies used:_
     * Bourbon Neat
 
 ##Moovweb
-* _Link:_ <https://www.moovweb.com>
+* _Link:_ [https://moovweb.com](https://moovweb.com)
 * _Company:_ Moovweb
 * _Description:_ Moovweb offers products and services that help our customers quickly take advantage of the mobile revolution. Our cloud-based platform offers the flexibility and power to deliver incredible mobile customer experiences while at the same time leveraging existing Web investments.
 
 ##threespot.
-* _Link:_ [http://www.threespot.com](http://www.threespot.com/)
+* _Link:_ [http://threespot.com](http://www.threespot.com/)
 * _Company:_ threespot.
 * _Description:_ threespot a digital agency founded on the belief that creative strategy and strategic creative can bring about meaningful change. We work for clients who inspire us and who are making a positive impact in our world.
 
 ##Remarkable Labs
-* _Link:_ [http://www.remarkablelabs.com](http://www.remarkablelabs.com)
+* _Link:_ [http://remarkablelabs.com](http://www.remarkablelabs.com)
 * _Company:_ Remarkable Labs
 * _Description:_ Remarkable Labs is a Ruby on Rails development shop based out of Toronto, Ontario. Our focus is to build well crafted web applications. We specialize in test-driven development, growing teams through training, and finding solutions for our clients.
 
@@ -51,7 +51,7 @@ Feel free to add your company or project.
 * _Description:_ Stattleship lets hockey, football, baseball, and basketball fans play stats games -- competitions to see who knows if a sports happening (like scoring a hat trick, throwing for 2 touchdowns, or hitting five 3-pointers) may or may not come true.
 
 ##Financial Diligence Networks
-* _Link:_ [http://www.gofdn.com/](http://www.gofdn.com/)
+* _Link:_ [http://gofdn.com/](http://www.gofdn.com/)
 * _Company:_ Financial Diligence Networks LLC
 * _Description:_ Financial Diligence Networks provides allocators and hedge funds with a beautifully designed web application for sharing, organizing, and analyzing current and comprehensive information necessary for intelligent business decision-making.
 * _Other technologies used:_
