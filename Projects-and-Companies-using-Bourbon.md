@@ -1,6 +1,15 @@
 The following is a list of companies and projects using Bourbon in a production environment.  
 Feel free to add your company or project.
 
+##checkthis
+* _Link:_ [http://checkthis.com](http://checkthis.com)
+* _Company:_ checkthis
+* _Description:_ Digital posters for social media. Publish here, share anywhere.
+* _Other technologies used:_
+    * Ruby On Rails
+    * CoffeeScript
+    * Spine.js
+
 ##EDGE for Mac
 * _Link:_ [http://edgeformac.com](http://edgeformac.com/)
 * _Company:_ Mech.IO
@@ -80,12 +89,3 @@ and connects them with leading employers.
 * _Other technologies used:_
     * Ruby On Rails
     * Bourbon Neat
-
-##checkthis
-* _Link:_ [http://checkthis.com](http://checkthis.com)
-* _Company:_ checkthis
-* _Description:_ Digital posters for social media. Publish here, share anywhere.
-* _Other technologies used:_
-    * Ruby On Rails
-    * CoffeeScript
-    * Spine.js
