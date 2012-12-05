@@ -45,6 +45,11 @@ Feel free to add your company or project.
 * _Company:_ Remarkable Labs
 * _Description:_ Remarkable Labs is a Ruby on Rails development shop based out of Toronto, Ontario. Our focus is to build well crafted web applications. We specialize in test-driven development, growing teams through training, and finding solutions for our clients.
 
+##Stattleship
+* _Link:_ [http://stattleship.com](http://stattleship.com)
+* _Company:_ Stattleship Inc.
+* _Description:_ Stattleship lets hockey, football, baseball, and basketball fans play stats games -- competitions to see who knows if a sports happening (like scoring a hat trick, throwing for 2 touchdowns, or hitting five 3-pointers) may or may not come true.
+
 ##Financial Diligence Networks
 * _Link:_ [http://www.gofdn.com/](http://www.gofdn.com/)
 * _Company:_ Financial Diligence Networks LLC
