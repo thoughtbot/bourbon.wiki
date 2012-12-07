@@ -2,6 +2,10 @@
 
 ## Changelog
 
+### [v3.0.1](https://github.com/thoughtbot/bourbon/commits/v3.0.1)
+* Refactored the compact() function to use sass's variable-arguments feature.
+* Removed unused variables from the radial-gradient function.
+
 ### [v3.0.0](https://github.com/thoughtbot/bourbon/commits/v3.0.0)
 * Requires Sass 3.2+
 * Removed the need to pass `-r ./stylesheets/sass/bourbon/lib/bourbon.rb` flag to the sass watch command.
