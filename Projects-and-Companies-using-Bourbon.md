@@ -18,9 +18,9 @@ Feel free to add your company or project.
     * Bourbon Neat
 
 ##Reachably
-* _Link:_ [http://reachably.com](https://www.reachably.com)
+* _Link:_ [https://reachably.com](https://www.reachably.com)
 * _Company:_ Reachably
-* _Description:_ Reachably is site that lets you reach the right people.
+* _Description:_ Reachably is a mobile and web app that lets you reach the right people in real time.
 * _Other technologies used:_
     * Ruby On Rails
     * Backbone.js
