@@ -1,4 +1,3 @@
-The following is a list of companies and projects using Bourbon in a production environment.  
 We know there are a lot more out there. So feel free to add your company or project.
 
 ##checkthis
