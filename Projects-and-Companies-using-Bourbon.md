@@ -1,5 +1,5 @@
 The following is a list of companies and projects using Bourbon in a production environment.  
-Feel free to add your company or project.
+We know there are lots of you our there. So feel free to add your company or project.
 
 ##checkthis
 * _Link:_ [http://checkthis.com](http://checkthis.com)
