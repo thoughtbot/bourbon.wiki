@@ -9,10 +9,10 @@ We know there are a lot more out there. So feel free to add your company or proj
     * CoffeeScript
     * Spine.js
 
-##EDGE for Mac
-* _Link:_ [http://edgeformac.com](http://edgeformac.com/)
+##Takana for Mac
+* _Link:_ [http://usetakana.com](http://usetakana.com/)
 * _Company:_ Mech.IO
-* _Description:_ EDGE is a Mac app for designing and styling in the browser. It connects your browser to your text editor so that you can see changes to stylesheets live.
+* _Description:_ Takana is a Mac app for designing and styling in the browser. It connects your browser to your text editor so that you can see changes to stylesheets live.
 * _Other technologies used:_
     * Bourbon Neat
 
