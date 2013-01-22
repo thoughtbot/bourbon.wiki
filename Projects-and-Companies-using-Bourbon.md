@@ -1,5 +1,13 @@
 We know there are a lot more out there. So feel free to add your company or project.
 
+##Eet.nu
+* _Link:_ [http://www.eet.nu/](http://www.eet.nu/)
+* _Company:_ Eet.nu BV
+* _Description:_ Community enhanced guide for restaurants in The Netherlands
+* _Other technologies used:_
+    * Ruby On Rails
+    * CoffeeScript
+
 ##checkthis
 * _Link:_ [http://checkthis.com](http://checkthis.com)
 * _Company:_ checkthis
