@@ -1,5 +1,14 @@
 We know there are a lot more out there. So feel free to add your company or project.
 
+##Recognize
+* _Link:_ [http://www.recognizeapp.com](http://www.recognizeapp.com/)
+* _Company:_ Recognize
+* _Description:_ Motivating the workplace through enterprise social recognition.
+* _Other technologies used:_
+    * Ruby On Rails
+    * jQuery
+    * Modernizr
+
 ##Eet.nu
 * _Link:_ [http://www.eet.nu/](http://www.eet.nu/)
 * _Company:_ Eet.nu BV
