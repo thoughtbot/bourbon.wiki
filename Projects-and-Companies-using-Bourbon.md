@@ -1,5 +1,10 @@
 We know there are a lot more out there. So feel free to add your company or project.
 
+##Disney
+* _Link:_ [http://disney.com](http://disney.com)
+* _Company:_ The Walt Disney Company, Disney Interactive
+* _Description:_ The online hub for all thing Disney.
+
 ##Minefold
 * _Link:_ [https://minefold.com](https://minefold.com)
 * _Company:_ Minefold
