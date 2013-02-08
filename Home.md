@@ -10,7 +10,7 @@
 * Added new [size addon](http://bourbon.io/docs/#size)
 * Added new [triangle addon](http://bourbon.io/docs/#triangle)
 * Added new [vendor prefix settings](http://bourbon.io/docs/#prefixer-settings)
-* Added the stylesheets path to Sass' load_paths allows non Rails apps to use the assets bundled with the gem directly, instead of copying them manually into each projects, and manually updating them.
+* Added the stylesheets path to Sass' load_paths. This allows non Rails apps to use the assets bundled with the gem directly, instead of copying them manually into each projects, and manually updating them.
 
 ### [v3.0.1](https://github.com/thoughtbot/bourbon/commits/v3.0.1)
 * Refactored the compact() function to use sass's variable-arguments feature.
