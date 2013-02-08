@@ -3,7 +3,7 @@
 ## Changelog
 
 ### [v3.1.0](https://github.com/thoughtbot/bourbon/commits/v3.1.0)
-* Added new [retina-image addon](http://bourbon.io/docs/#keyframes)
+* Added new [retina-image addon](http://bourbon.io/docs/#retina-image)
 * Added new [keyframes mixin](http://bourbon.io/docs/#keyframes)
 * Added new [Pixel to Ems addon](http://bourbon.io/docs/#px-to-em)
 * Added new [placeholder mixin](http://bourbon.io/docs/#placeholder)
