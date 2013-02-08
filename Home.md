@@ -2,6 +2,16 @@
 
 ## Changelog
 
+### [v3.1.0](https://github.com/thoughtbot/bourbon/commits/v3.1.0)
+* Added new [retina-image addon](http://bourbon.io/docs/#keyframes)
+* Added new [keyframes mixin](http://bourbon.io/docs/#keyframes)
+* Added new [Pixel to Ems addon](http://bourbon.io/docs/#px-to-em)
+* Added new [placeholder mixin](http://bourbon.io/docs/#placeholder)
+* Added new [size addon](http://bourbon.io/docs/#size)
+* Added new [triangle addon](http://bourbon.io/docs/#triangle)
+* Added new [vendor prefix settings](http://bourbon.io/docs/#prefixer-settings)
+* Added the stylesheets path to Sass' load_paths allows non Rails apps to use the assets bundled with the gem directly, instead of copying them manually into each projects, and manually updating them.
+
 ### [v3.0.1](https://github.com/thoughtbot/bourbon/commits/v3.0.1)
 * Refactored the compact() function to use sass's variable-arguments feature.
 * Removed unused variables from the radial-gradient function.
