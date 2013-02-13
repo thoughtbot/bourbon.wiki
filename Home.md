@@ -2,7 +2,7 @@
 
 ## Changelog
 
-### [v3.1.0](https://github.com/thoughtbot/bourbon/commits/v3.1.0)
+### [v3.1.0 – Feb 8 '13](https://github.com/thoughtbot/bourbon/commits/v3.1.0) 
 * Added new [retina-image addon](http://bourbon.io/docs/#retina-image)
 * Added new [keyframes mixin](http://bourbon.io/docs/#keyframes)
 * Added new [Pixel to Ems addon](http://bourbon.io/docs/#px-to-em)
@@ -12,11 +12,11 @@
 * Added new [vendor prefix settings](http://bourbon.io/docs/#prefixer-settings)
 * Added the stylesheets path to Sass' load_paths. This allows non Rails apps to use the assets bundled with the gem directly, instead of copying them manually into each projects, and manually updating them.
 
-### [v3.0.1](https://github.com/thoughtbot/bourbon/commits/v3.0.1)
+### [v3.0.1 – Dec 7 '12](https://github.com/thoughtbot/bourbon/commits/v3.0.1)
 * Refactored the compact() function to use sass's variable-arguments feature.
 * Removed unused variables from the radial-gradient function.
 
-### [v3.0.0](https://github.com/thoughtbot/bourbon/commits/v3.0.0)
+### [v3.0.0 – – Dec 6 '12](https://github.com/thoughtbot/bourbon/commits/v3.0.0)
 * Requires Sass 3.2+
 * Removed the need to pass `-r ./stylesheets/sass/bourbon/lib/bourbon.rb` flag to the sass watch command.
 * Removed the `compact()` ruby function. Bourbon is now an all sass library and platform agnostic!!
@@ -37,10 +37,10 @@
 * See the [border-radius docs](http://bourbon.io/#border-radius) for a list of border-radius mixins that have **NOT** been deprecated.
 
 
-### [v2.1.3](https://github.com/thoughtbot/bourbon/commits/v2.1.3)
+### [v2.1.3 – Dec 5 '12](https://github.com/thoughtbot/bourbon/commits/v2.1.3)
 * Fixed incorrect clearfix mixin for IE6/7
 
-### [v2.1.2](https://github.com/thoughtbot/bourbon/commits/v2.1.2)
+### [v2.1.2 – Nov 2 '12](https://github.com/thoughtbot/bourbon/commits/v2.1.2)
 * New command line tools (bourbon help, --help, -h, --version, -v, --force, --path)
 * Added asset-pipeline support for `@font-face` mixin with `$asset-pipeline:true` argument
 * New `hidpi-media-query` Mixin
