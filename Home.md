@@ -2,6 +2,13 @@
 
 ## Changelog
 
+### [v3.1.0](https://github.com/thoughtbot/bourbon/commits/v3.1.1) 
+Feb 19 2013
+* Added new [transform-style mixin](http://bourbon.io/docs/#transform)
+* Fixed bug with [retina-image addon](http://bourbon.io/docs/#retina-image) to load correct 1x asset-pipeline image.
+* Fixed bug with [hide-text addon](http://bourbon.io/docs/#hide-text)
+* Removed deprecated [box-shadow mixin](http://bourbon.io/docs/#box-shadow) from the [button addon](http://bourbon.io/docs/#buttons).
+
 ### [v3.1.0](https://github.com/thoughtbot/bourbon/commits/v3.1.0) 
 Feb 8 2013
 * Added new [retina-image addon](http://bourbon.io/docs/#retina-image)
