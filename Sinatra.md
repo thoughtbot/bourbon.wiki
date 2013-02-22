@@ -1,4 +1,4 @@
-You should be able to pull bourbon in right from the gem. We've added bourbon to the sass.load_pat.
+You should be able to pull bourbon in right from the gem. We've added bourbon to the sass.load_paths.
 Relevant pull-request: https://github.com/thoughtbot/bourbon/pull/161
 
 ```
