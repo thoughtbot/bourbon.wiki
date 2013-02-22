@@ -2,6 +2,8 @@ You should be able to pull bourbon in right from the gem. We've added bourbon to
 
 See Relevant pull-request: https://github.com/thoughtbot/bourbon/pull/161
 
+##Installation
+
 ```
 gem 'bourbon'
 ```
