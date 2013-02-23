@@ -2,7 +2,7 @@
 
 ## Changelog
 
-### [v3.1.0](https://github.com/thoughtbot/bourbon/commits/v3.1.1) 
+### [v3.1.1](https://github.com/thoughtbot/bourbon/commits/v3.1.1) 
 Feb 19 2013
 * Added new [transform-style mixin](http://bourbon.io/docs/#transform)
 * Fixed bug with [retina-image addon](http://bourbon.io/docs/#retina-image) to load correct 1x asset-pipeline image.
