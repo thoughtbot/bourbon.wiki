@@ -1,7 +1,7 @@
 ### Visit our wiki [Pages](https://github.com/thoughtbot/bourbon/wiki/_pages)
 
 ## Changelog
-### [v3.1.2](https://github.com/thoughtbot/bourbon/commits/v3.1.2)
+### [v3.1.2.1](https://github.com/thoughtbot/bourbon/commits/v3.1.2)
 April 10 2013
 * Removed unneeded vendor prefixes from [transition](http://bourbon.io/docs/#transitions) and [perspective](http://bourbon.io/docs/#perspective) mixins.
 * Removed unnecessary `ms` vendor prefix from [keyframes mixin](http://bourbon.io/docs/#keyframes)
