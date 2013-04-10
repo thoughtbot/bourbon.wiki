@@ -9,7 +9,7 @@ April 10 2013
 * Updated [background-image](http://bourbon.io/docs/#background-image) and [background shorthand](http://bourbon.io/docs/#background) mixins to output new gradient specs.
 * Updated radial-gradient [mixin](http://bourbon.io/docs/#radial-gradient) and [function](http://bourbon.io/docs/#radial-gradient-function) to output new spec.
 * Updated linear-gradient [mixin](http://bourbon.io/docs/#linear-gradient) and [function](http://bourbon.io/docs/#linear-gradient-function) to output new spec.
-* Added new [backface-visibility mixin](https://github.com/thoughtbot/bourbon/blob/master/app/assets/stylesheets/css3/_backface-visibility.scss
+* Added new [backface-visibility mixin](https://github.com/thoughtbot/bourbon/blob/master/app/assets/stylesheets/css3/_backface-visibility.scss)
 * Added [placeholder](http://bourbon.io/docs/#placeholder) support for Firefox 19+
 
 ##### Deprecation warning — must read!
