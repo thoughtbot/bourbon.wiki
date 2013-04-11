@@ -5,6 +5,7 @@
 April 10 2013
 * Updated radial-gradient [mixin](http://bourbon.io/docs/#radial-gradient) and [function](http://bourbon.io/docs/#radial-gradient-function) to output new spec.
 * Updated linear-gradient [mixin](http://bourbon.io/docs/#linear-gradient) and [function](http://bourbon.io/docs/#linear-gradient-function) to output new spec.
+* Removed `moz, ms, o` vendor-prefixes from the `linear-gradient()` and `radial-gradient()` mixins and function.
 * Updated [background-image](http://bourbon.io/docs/#background-image) and [background shorthand](http://bourbon.io/docs/#background) mixins to output new gradient specs.
 * Added new [backface-visibility mixin](http://bourbon.io/docs/#backface-visibility)
 * Removed unneeded vendor prefixes from [transition](http://bourbon.io/docs/#transitions) and [perspective](http://bourbon.io/docs/#perspective) mixins.
