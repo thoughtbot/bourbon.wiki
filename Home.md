@@ -3,13 +3,14 @@
 ## Changelog
 ### [v3.1.2.1](https://github.com/thoughtbot/bourbon/commits/v3.1.2)
 April 10 2013
-* Removed unneeded vendor prefixes from [transition](http://bourbon.io/docs/#transitions) and [perspective](http://bourbon.io/docs/#perspective) mixins.
-* Removed unnecessary `ms` vendor prefix from [keyframes mixin](http://bourbon.io/docs/#keyframes)
-* Fixed bug in the prefixer mixin that was throwing unnecessary warnings.
-* Updated [background-image](http://bourbon.io/docs/#background-image) and [background shorthand](http://bourbon.io/docs/#background) mixins to output new gradient specs.
 * Updated radial-gradient [mixin](http://bourbon.io/docs/#radial-gradient) and [function](http://bourbon.io/docs/#radial-gradient-function) to output new spec.
 * Updated linear-gradient [mixin](http://bourbon.io/docs/#linear-gradient) and [function](http://bourbon.io/docs/#linear-gradient-function) to output new spec.
-* Added new [backface-visibility mixin](https://github.com/thoughtbot/bourbon/blob/master/app/assets/stylesheets/css3/_backface-visibility.scss)
+* Updated [background-image](http://bourbon.io/docs/#background-image) and [background shorthand](http://bourbon.io/docs/#background) mixins to output new gradient specs.
+* Added new [backface-visibility mixin](http://bourbon.io/docs/#backface-visibility)
+* Removed unneeded vendor prefixes from [transition](http://bourbon.io/docs/#transitions) and [perspective](http://bourbon.io/docs/#perspective) mixins.
+* Removed unnecessary `ms` vendor prefix from [keyframes mixin](http://bourbon.io/docs/#keyframes)
+* Fixed bug in the prefixer mixin that was throwing unnecessary warnings. [issue 205](https://github.com/thoughtbot/bourbon/issues/205)
+(https://github.com/thoughtbot/bourbon/blob/master/app/assets/stylesheets/css3/_backface-visibility.scss)
 * Added [placeholder](http://bourbon.io/docs/#placeholder) support for Firefox 19+
 
 ##### Deprecation warning — must read!
