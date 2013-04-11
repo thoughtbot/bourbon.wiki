@@ -10,7 +10,6 @@ April 10 2013
 * Removed unneeded vendor prefixes from [transition](http://bourbon.io/docs/#transitions) and [perspective](http://bourbon.io/docs/#perspective) mixins.
 * Removed unnecessary `ms` vendor prefix from [keyframes mixin](http://bourbon.io/docs/#keyframes)
 * Fixed bug in the prefixer mixin that was throwing unnecessary warnings. [issue 205](https://github.com/thoughtbot/bourbon/issues/205)
-(https://github.com/thoughtbot/bourbon/blob/master/app/assets/stylesheets/css3/_backface-visibility.scss)
 * Added [placeholder](http://bourbon.io/docs/#placeholder) support for Firefox 19+
 
 ##### Deprecation warning — must read!
