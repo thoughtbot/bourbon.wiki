@@ -2,6 +2,7 @@
 
 ## Changelog
 ### [v3.1.3](https://github.com/thoughtbot/bourbon/commits/v3.1.3)
+April 14 2013
 * Fixed bug with backwards compatibility of the older `linear-gradient()` syntax—specifically `side-and-corner` support.
 
 ##### Important note
