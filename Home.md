@@ -1,7 +1,13 @@
-### Visit our wiki [Pages](https://github.com/thoughtbot/bourbon/wiki/_pages)
+## Visit our wiki [Pages](https://github.com/thoughtbot/bourbon/wiki/_pages)
 
 ## Changelog
-### [v3.1.2.1](https://github.com/thoughtbot/bourbon/commits/v3.1.2)
+### [v3.1.3](https://github.com/thoughtbot/bourbon/commits/v3.1.3)
+* Fixed bug with backwards compatibility of the older linear-gradient() syntax—specifically `side-and-corner` support.
+
+##### Important Note
+* If you wish to upgrade to the new `linear-gradient()` spec syntax, view the [upgrade guide]. (https://github.com/thoughtbot/bourbon/issues/220#issuecomment-16352560)
+
+### [v3.1.2.1](https://github.com/thoughtbot/bourbon/commits/v3.1.2.1)
 April 10 2013
 * Updated radial-gradient [mixin](http://bourbon.io/docs/#radial-gradient) and [function](http://bourbon.io/docs/#radial-gradient-function) to output new spec.
 * Updated linear-gradient [mixin](http://bourbon.io/docs/#linear-gradient) and [function](http://bourbon.io/docs/#linear-gradient-function) to output new spec.
