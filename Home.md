@@ -1,6 +1,10 @@
 ## Visit our [wiki Pages](https://github.com/thoughtbot/bourbon/wiki/_pages)
 
 ## Changelog
+### [v3.1.4](https://github.com/thoughtbot/bourbon/commits/v3.1.4)
+April 21 2013
+* `border-image()` mixin now plays nicely with the new `linear-gradient()` mixin changes.
+
 ### [v3.1.3](https://github.com/thoughtbot/bourbon/commits/v3.1.3)
 April 14 2013
 * Fixed bug with backwards compatibility of the older `linear-gradient()` syntax—specifically `side-and-corner` support.
