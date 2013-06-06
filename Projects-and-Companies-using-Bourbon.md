@@ -119,3 +119,10 @@ and connects them with leading employers.
 * _Other technologies used:_
     * Ruby On Rails
     * Bourbon Neat
+
+##InstallThisApp.com
+* _Link:_ [http://installthisapp.com](http://installthisapp.com)
+* _Company:_ InstallThisApp
+* _Description:_ Custom apps and marketing tools for Facebook pages.
+* _Other technologies used:_
+    * Ruby On Rails
