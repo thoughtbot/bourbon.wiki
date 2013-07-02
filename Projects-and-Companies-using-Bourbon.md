@@ -126,3 +126,11 @@ and connects them with leading employers.
 * _Description:_ Custom apps and marketing tools for Facebook pages.
 * _Other technologies used:_
     * Ruby On Rails
+
+##Robin Berghuijs Design
+* _Link:_ [http://robinberghuijs.com](http://robinberghuijs.com)
+* _Company:_ Robin Berghuijs Design
+* _Description:_ Personal portfolio
+* _Other technologies used:_
+    * Bourbon Neat
+    * Middleman / Ruby On Rails
