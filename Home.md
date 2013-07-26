@@ -73,7 +73,7 @@ Dec 6 2012
   * `border-top-right-radius()`
   * `border-bottom-left-radius()`
   * `border-bottom-right-radius()`
-* See the [border-radius docs](http://bourbon.io/#border-radius) for a list of border-radius mixins that have **NOT** been deprecated.
+* See the [border-radius docs](http://bourbon.io/docs/#border-radius) for a list of border-radius mixins that have **NOT** been deprecated.
 
 
 ### [v2.1.3](https://github.com/thoughtbot/bourbon/commits/v2.1.3)
