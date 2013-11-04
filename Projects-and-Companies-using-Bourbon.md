@@ -9,11 +9,6 @@ We know there are a lot more out there. So feel free to add your company or proj
     * Backbone
     * jQuery
 
-##Minefold
-* _Link:_ [https://minefold.com](https://minefold.com)
-* _Company:_ Minefold
-* _Description:_ Simple game servers.
-
 ##Recognize
 * _Link:_ [http://www.recognizeapp.com](http://www.recognizeapp.com/)
 * _Company:_ Recognize
