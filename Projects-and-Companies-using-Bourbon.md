@@ -129,3 +129,11 @@ and connects them with leading employers.
 * _Other technologies used:_
     * Bourbon Neat
     * Middleman / Ruby On Rails
+
+##RightScale
+* _Link:_ [http://rightscale.com](http://rightscale.com)
+* _Company:_ RightScale
+* _Description:_ RightScale is a company that markets software as a service for managing the equipment that provides cloud computing.
+* _Other technologies used:_
+    * Ruby On Rails
+    * Backbone.js
