@@ -137,3 +137,19 @@ and connects them with leading employers.
 * _Other technologies used:_
     * Ruby On Rails
     * Backbone.js
+
+##Herelde
+* _Link:_ [http://www.herelde.com](http://www.herelde.com)
+* _Company:_ Herelde
+* _Other technologies used:_
+    * Jekyll
+    * Bourbon Neat
+
+##Print Squares
+* _Link:_ [https://www.printsquares.com](https://www.printsquares.com)
+* _Company:_ Print Squares
+* _Description:_ Print Squares is a printing services that lets your print all your saved memories on Instagram.
+* _Other technologies used:_
+    * Ruby on Rails
+    * Bourbon Neat
+    * Coffeescript
