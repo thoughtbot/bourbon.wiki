@@ -153,3 +153,12 @@ and connects them with leading employers.
     * Ruby on Rails
     * Bourbon Neat
     * Coffeescript
+
+##Breaking Bad Denmark
+* _Link:_ [http://www.breaking-bad.dk/](http://www.breaking-bad.dk/)
+* _Company:_ Danish Breaking Bad fan website
+* _Description:_ For all the Danish Breaking Bad series fans.
+* _Other technologies used:_
+    * Umbraco CMS
+    * Grunt
+    * Neat
