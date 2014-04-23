@@ -1,6 +1,6 @@
 Visit our [wiki Pages](https://github.com/thoughtbot/bourbon/wiki/_pages)
 
-### Changelog has moved: [View Releases](https://github.com/thoughtbot/bourbon/releases)
+### :warning: Changelog has moved: [View Releases](https://github.com/thoughtbot/bourbon/releases)
 ### [v3.1.4](https://github.com/thoughtbot/bourbon/commits/v3.1.4)
 April 21 2013
 * `border-image()` mixin now plays nicely with the new `linear-gradient()` mixin changes.
