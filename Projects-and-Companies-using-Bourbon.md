@@ -162,3 +162,14 @@ and connects them with leading employers.
     * Umbraco CMS
     * Grunt
     * Neat
+
+
+##Ensibuuko
+* _Link:_ [http://ensibuuko.com](http://ensibuuko.com)
+* _Company:_ Ensibuuko
+* _Description:_ Online and mobile financial services for farmers (currently in Uganda)
+* _Other technologies used:_
+    * Ruby On Rails
+    * Sidekiq
+    * jQuery
+    * PostgresSQL
