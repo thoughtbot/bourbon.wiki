@@ -173,3 +173,13 @@ and connects them with leading employers.
     * Sidekiq
     * jQuery
     * PostgresSQL
+
+##ThomasNet RPM
+* _Link:_ [http://business.thomasnet.com/rpm](http://business.thomasnet.com/rpm)
+* _Company:_ ThomasNet RPM
+* _Description:_ Digital marketing agency for industrial companies.
+* _Other technologies used:_
+    * HubSpot COS
+    * jQuery
+    * HTML5 Boilerplate
+    * Neat Grid
