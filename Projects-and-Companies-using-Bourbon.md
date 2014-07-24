@@ -183,3 +183,13 @@ and connects them with leading employers.
     * jQuery
     * HTML5 Boilerplate
     * Neat Grid
+
+##ClearSight Studio
+* _Link:_ [http://clearsightstudio.com](http://clearsightstudio.com)
+* _Company:_ ClearSight, LLC
+* _Description:_ Web and mobile app design and development studio near Portland, Oregon
+* _Other technologies used:_
+    * Middleman static site generator
+    * CoffeeScript
+    * Neat Grid
+    * Bitters
