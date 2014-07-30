@@ -1,42 +1,74 @@
+### Commands
+
 * `bourbon help`
 * `bourbon install`
 * `bourbon update`
 
-Flags:
-* `--help` `-h`
+### Flags
+
+* `--help` or `-h`
 * `--path`
 * `--force`
-* `--version` `-v`
+* `--version` or `-v`
 
-## Install
+### Install
 
-    # Install bourbon into current directory
-    $ bourbon install
+Install the Bourbon library into the _current_ directory:
+
+```bash
+bourbon install
+```
+
+Or install Bourbon into a _specific_ directory:
+
+```bash
+bourbon install --path ./stylesheets/sass/
+```
+
+This generates a `bourbon` directory with all of the necessary files. It’s not recommended to add or modify the Bourbon files so that you can update Bourbon easily.
+
+### Force install
     
-    # Or install bourbon into a specific directory
-    $ bourbon install --path ./stylesheets/sass/
+Force install (overwrite) the Bourbon library into the _current_ directory:
 
-This will generate a folder called `bourbon` containing all the mixins and other necessary bourbon files. It is recommended not to add or modify the bourbon files so that you can update bourbon easily.
+```bash
+bourbon install --force
+```
 
-## Force Install
-    
-    # Force install/overwrite in current directory
-    $ bourbon install --force
+Or force install (overwrite) Bourbon into a _specific_ directory:
 
-    # Force install/overwrite in specific directory
-    $ bourbon install --force --path ./stylesheets/sass/
+```bash
+bourbon install --force --path ./stylesheets/sass/
+```
 
-## Update
-This will delete the bourbon directory and regenerate it.
+### Update
 
-    # Update current directory
-    $ bourbon update
-    
-    # Update a specific directory
-    $ bourbon update --path ./stylesheets/sass/
+This will delete the Bourbon files from the _current_ directory and regenerate it:
 
-## Note: Keep the gem up-to-date
-The *Bourbon command line tools* pull the files from the Bourbon gem. So you'll need to keep the gem up to date.
+```bash
+bourbon update
+```
 
-    $ gem update bourbon
-    $ bourbon update --path ./stylesheets/sass/
+You can also update a _specific_ directory:
+
+```bash
+bourbon update --path ./stylesheets/sass/
+```
+
+### Keeping the gem up-to-date
+
+The Bourbon command line interface pulls the files from the Bourbon gem. So you’ll need to keep the gem up-to-date:
+
+```bash
+gem update bourbon
+```
+
+```bash
+bourbon update --path ./stylesheets/sass/
+```
+
+You can check what version of the Bourbon gem you have by running:
+
+```bash
+bourbon -v
+```
