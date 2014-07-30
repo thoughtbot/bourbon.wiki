@@ -1,20 +1,31 @@
-####Install
+1. Install the Bourbon gem:
 
-    gem install bourbon
+  ```bash
+  gem install bourbon
+  ```
 
-Install Bourbon into the current directory by generating the `bourbon` folder:
+2. Install the Bourbon library into the current directory:
 
-    bourbon install
+  ```bash
+  bourbon install
+  ```
 
-<small>The generated folder will contain all the mixins and other necessary Bourbon files.   
-It is recommended not to add or modify the Bourbon files so that you can update Bourbon easily.</small>
+  **Pro Tip:** You can specify a target directory using the `path` flag:
 
-#### Sass Watch
-*Sass Watch:* To output properly, Bourbon must be explicitly required (`-r`) by Sass at the command line:
+  ```bash
+  bourbon install --path my/custom/path/
+  ```
 
-    # Example (project root directory)
-    sass --watch stylesheets/sass:stylesheets -r ./stylesheets/sass/bourbon/lib/bourbon.rb
+3. Setup Sass compiling (to output properly, Bourbon v2.x must be explicitly required using the `-r` flag with Sass):
 
-Lastly, import the mixins at the beginning of your stylesheet(s):
+  ```bash
+  # Example, you may need to change the paths to fit your project
+  sass --watch stylesheets/sass:stylesheets -r ./stylesheets/sass/bourbon/lib/bourbon.rb
 
-    @import 'bourbon/bourbon';
+4. Import Bourbon at the beginning of your stylesheet:
+
+  ```scss
+  @import "bourbon/bourbon";
+  ```
+
+  It is recommended not to add or modify the Bourbon files so that you can update Bourbon easily.
