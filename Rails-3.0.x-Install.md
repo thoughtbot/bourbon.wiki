@@ -1,20 +1,33 @@
-In your Gemfile:
+1. Add Bourbon to your Gemfile:
 
-    gem 'bourbon'
+  ```ruby
+  gem 'bourbon'
+  ```
 
-Then run:
+2. Then run:
 
-    $ bundle install
+  ```bash
+  bundle install
+  ```
 
-For Rails 3.0.x you must run the installation rake task. You should run this task every time a new version of Bourbon is released.
-This will copy the Sass files into your project's `public/stylesheets/sass` directory.
+3. Run the rake task:
 
-    rake bourbon:install
+  For Rails 3.0.x you must run the installation rake task. You should run this task every time a new version of Bourbon is released.
 
-Import the mixins at the beginning of your stylesheet
+  This will copy the Sass files into your project’s `public/stylesheets/sass` directory.
 
-    @import 'bourbon/bourbon';
+  ```bash
+  rake bourbon:install
+  ```
 
-*Optional*: If you use a non-standard location for your sass files, you can specify the path to your sass files as an argument to the install task
+5. Import Bourbon at the beginning of your stylesheet:
 
-    rake bourbon:install[app/stylesheets]
+  ```scss
+  @import "bourbon/bourbon";
+  ```
+
+  *Optional*: If you use a non-standard location for your Sass files, you can specify the path as an argument to the install task:
+
+  ```bash
+  rake bourbon:install[app/stylesheets]
+  ```
