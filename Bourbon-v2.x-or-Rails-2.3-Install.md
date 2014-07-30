@@ -21,6 +21,7 @@
   ```bash
   # Example, you may need to change the paths to fit your project
   sass --watch stylesheets/sass:stylesheets -r ./stylesheets/sass/bourbon/lib/bourbon.rb
+  ```
 
 4. Import Bourbon at the beginning of your stylesheet:
 
