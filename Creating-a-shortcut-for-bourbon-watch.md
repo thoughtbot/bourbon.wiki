@@ -1,19 +1,27 @@
-To create an alias (shortcut) for the bourbon `sass --watch ...` command, follow the steps below.
+To create an alias (shortcut) for the Bourbon-specific `sass --watch ...` command, follow these steps:
 
-1. Create an ~/.aliases dotfile:
+1. Create an `~/.aliases` dotfile:
 
-        touch ~/.aliases
+  ```bash
+  touch ~/.aliases
+  ```
 
-1. Add the following line to your new ~/.aliases dotfile:
+2. Add the following line to your new `~/.aliases` dotfile:
 
-        alias bw='sass --watch stylesheets/sass:stylesheets -r ./stylesheets/sass/bourbon/lib/bourbon.rb'
+  ```bash
+  alias bw='sass --watch stylesheets/sass:stylesheets -r ./stylesheets/sass/bourbon/lib/bourbon.rb'
+  ```
 
-1. Add the following line to ~/.bashrc to load the .aliases file
+3. Add the following line to `~/.bashrc` to load the `.aliases` file:
 
-        source ~/.aliases
+  ```bash
+  source ~/.aliases
+  ```
 
-1. Restart terminal. Now from the command line run:
+4. Restart your terminal. Now from the command line run:
 
-        bw
+  ```bash
+  bw
+  ```
 
-If successful, the bourbon specific `sass --watch ...` command should have been executed.
+  If successful, the Bourbon-specific `sass --watch ...` command should have been executed.
