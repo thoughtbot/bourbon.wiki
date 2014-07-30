@@ -1,16 +1,21 @@
-You should be able to pull bourbon in right from the gem. We've added bourbon to the sass.load_paths.
+You should be able to pull Bourbon in right from the gem. We’ve added Bourbon to the `sass.load_paths`.
 
-See Relevant pull-request: https://github.com/thoughtbot/bourbon/pull/161
+See relevant pull-request: https://github.com/thoughtbot/bourbon/pull/161
 
-##Installation
+### Installation
 
-```
-gem 'bourbon'
-```
-```scss
-@import 'bourbon';
-```
+1. Add Bourbon to your Gemfile:
 
-Restart your app and you should be good to go!
+  ```ruby
+  gem 'bourbon'
+  ```
 
-*note*: needs testing
+2. Import Bourbon at the beginning of your stylesheet:
+
+  ```scss
+  @import "bourbon";
+  ```
+
+3. Restart your app and you should be good to go!
+
+*Note*: needs testing
