@@ -200,3 +200,11 @@ and connects them with leading employers.
 * _Description:_ A customizable Sass based theme for the Vaadin open source web application framework.
 * _Other technologies used:_
     * Java-based Sass compiler [https://github.com/vaadin/sass-compiler](https://github.com/vaadin/sass-compiler)
+
+##Mess
+* _Link:_ [http://thisismess.com/](http://thisismess.com/)
+* _Company:_ Mess.
+* _Description:_ An interactive marketing firm that doesn't suck. We use Bourbon across all of our projects.
+* _Other technologies used:_
+    * Python/Django
+    * CodeKit
