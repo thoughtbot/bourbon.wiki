@@ -25,7 +25,7 @@ Or install Bourbon into a _specific_ directory:
 bourbon install --path ./stylesheets/sass/
 ```
 
-This generates a `bourbon` directory with all of the necessary files. It’s not recommended to add or modify the Bourbon files so that you can update Bourbon easily.
+This generates a `bourbon` directory with all of the necessary files. It’s not recommended to add or modify the Bourbon files so that you can update them easily.
 
 ### Force install
     
