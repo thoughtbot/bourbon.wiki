@@ -20,5 +20,6 @@ See relevant pull-request: https://github.com/thoughtbot/bourbon/pull/161
 
 *Note*: needs testing
 
-Demo:
+### Demo
+
 [@runemadeson](https://github.com/runemadsen) was kind enough to setup a demo repo demonstrating Bourbon and Neat with Sprockets and the `sinatra-asset-pipeline` gem. https://github.com/runemadsen/sinatra-asset-pipeline-bourbon-neat
