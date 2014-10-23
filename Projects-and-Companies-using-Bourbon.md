@@ -9,6 +9,16 @@ We know there are a lot more out there. So feel free to add your company or proj
     * Backbone
     * jQuery
 
+##Santa Fe College
+* _Link:_ [http://sfcollege.edu/ccs/](http://sfcollege.edu/ccs/)
+* _Company:_ College
+* _Description:_ Santa Fe College is a state college located in Gainesville, Florida. Santa Fe College was twice named (2012 and 2014) among the top 10 community colleges in the nation by the prestigious Aspen Institute. This is our department "Communications and Creative Services" (or CCS). It's the main source for internal and external communications online, in print, in person, and in the media.
+* _Other technologies used:_
+    * Bourbon Neat
+    * CodeKit
+    * jQuery
+    * HTML5 Boilerplate
+
 ##Recognize
 * _Link:_ [http://www.recognizeapp.com](http://www.recognizeapp.com/)
 * _Company:_ Recognize
