@@ -218,3 +218,10 @@ and connects them with leading employers.
 * _Other technologies used:_
     * Python/Django
     * CodeKit
+
+##Some Like it Neat, a WordPress Starter Theme
+* _Link:_ [http://wordpress.org/themes/some-like-it-neat/](http://wordpress.org/themes/some-like-it-neat/)
+* _Company:_ DigiSavvy
+* _Description:_ Some Like it Neat is a WordPress starter theme that uses Bourbon and Neat as its means of providing easy-to-use responsiveness. At DigiSavvy we use this theme on all our projects
+* _Other technologies used:_
+    * Gulp
