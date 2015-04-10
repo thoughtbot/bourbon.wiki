@@ -50,21 +50,6 @@
 * _Other technologies used:_
     * Bourbon Neat
 
-##Reachably
-* _Link:_ [https://reachably.com](https://www.reachably.com)
-* _Company:_ Reachably
-* _Description:_ Reachably is a mobile and web app that lets you reach the right people in real time.
-* _Other technologies used:_
-    * Ruby On Rails
-    * Backbone.js
-
-##Your Grind
-* _Link:_ [https://yourgrind.com](https://www.yourgrind.com/)
-* _Company:_ Your Grind Ltd.
-* _Description:_ We roast our coffee in small batches, and ship when it’s at its best.
-* _Other technologies used:_
-    * Bourbon Neat
-
 ##Leaf
 * _Link:_ [http://leaf.me](http://www.leaf.me/)
 * _Company:_ Leaf
@@ -152,35 +137,6 @@ and connects them with leading employers.
 * _Other technologies used:_
     * Jekyll
     * Bourbon Neat
-
-##Print Squares
-* _Link:_ [https://www.printsquares.com](https://www.printsquares.com)
-* _Company:_ Print Squares
-* _Description:_ Print Squares is a printing services that lets your print all your saved memories on Instagram.
-* _Other technologies used:_
-    * Ruby on Rails
-    * Bourbon Neat
-    * Coffeescript
-
-##Breaking Bad Denmark
-* _Link:_ [http://www.breaking-bad.dk/](http://www.breaking-bad.dk/)
-* _Company:_ Danish Breaking Bad fan website
-* _Description:_ For all the Danish Breaking Bad series fans.
-* _Other technologies used:_
-    * Umbraco CMS
-    * Grunt
-    * Neat
-
-
-##Ensibuuko
-* _Link:_ [http://ensibuuko.com](http://ensibuuko.com)
-* _Company:_ Ensibuuko
-* _Description:_ Online and mobile financial services for farmers (currently in Uganda)
-* _Other technologies used:_
-    * Ruby On Rails
-    * Sidekiq
-    * jQuery
-    * PostgresSQL
 
 ##ThomasNet RPM
 * _Link:_ [http://business.thomasnet.com/rpm](http://business.thomasnet.com/rpm)
